@@ -1,0 +1,22 @@
+{
+    "total_collisions": 1,
+    "emergency_collisions": 0,
+    "collisions_per_type": {
+        "car": 1,
+        "bus": 0,
+        "truck": 1,
+        "rickshaw": 0,
+        "bike": 0,
+        "ambulance": 0,
+        "firetruck": 0,
+        "police": 0
+    },
+    "log": [
+        {
+            "time": 10.637604475021362,
+            "v1": "truck",
+            "v2": "car",
+            "critical": false
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Mac files
+.DS_Store
+__MACOSX/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Environment files
+.env
